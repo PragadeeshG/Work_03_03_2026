@@ -1,0 +1,15 @@
+create table if not exists legal_hold_override_request(
+legal_hold_override_id bigint not null,
+record_id bigint null,
+legal_hold_id bigint null,
+requested_by varchar(255) null,
+requester_department varchar(255) null,
+override_reason varchar(255) null,
+legal_case_reference varchar(255) null,
+risk_assessment_level varchar(255) null,
+impact_analysis varchar(255) null,
+proposed_disposition_date varchar(255) null,
+review_committee varchar(255) null,
+requested_date varchar(255) null,
+override_status varchar(255) null,
+constraint legal_hold_override_request_pk primary key(legal_hold_override_id));

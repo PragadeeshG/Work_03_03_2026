@@ -1,0 +1,16 @@
+create table if not exists disposition_escalation_matrix(
+audit_register_id bigint not null,
+audit_type varchar(255) null,
+audit_scope varchar(255) null,
+regulatory_body varchar(255) null,
+regulation_reference varchar(255) null,
+business_unit varchar(255) null,
+audit_period_start_date varchar(255) null,
+audit_period_end_date varchar(255) null,
+audit_initiated_date varchar(255) null,
+audit_completed_date varchar(255) null,
+lead_auditor varchar(255) null,
+audit_findings_summary varchar(255) null,
+risk_rating varchar(255) null,
+compliance_status varchar(255) null,
+constraint disposition_escalation_matrix_pk primary key(audit_register_id));
